@@ -1,7 +1,6 @@
 ## beampo.py
 
-`beampo` = 'bean' (from the Japanese term 豆本 for miniature books, literally 'bean book')
-+ 'imposition' (arranging pages of a book for printing)
+`beampo` = 'bean' (from the Japanese term 豆本 for miniature books, literally 'bean book') + 'imposition' (arranging pages of a book for printing)
 
 Beampo is a script for preparing pages from a PDF file for printing on A4-size paper.
 
@@ -33,4 +32,5 @@ If the input has more than 32 pages, multiple signatures will need to be folded 
 
 Flyleaves are left on the final signature, to be removed before binding.
 Ideally, keep the total input page count close to a multiple of 32.
+
 
